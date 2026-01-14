@@ -5,7 +5,7 @@ vectorizer = joblib.load("vectorizer.jb")
 model = joblib.load("lr_model.jb")
 
 st.title("Fake News Detector")
-st.write("Enter a News Article below to check whether it is Fake or Real. ")
+st.write("Enter a News Article below to check whether it is Fake or Real.")
 
 inputn = st.text_area("News Article:","")
 
